@@ -5,16 +5,19 @@ A vast technological superpower. The USA in 2050 remains a first tier superpower
 **Allies With**	
 	
 Commonwealth of Nations
+
 European Union	
 	
 **Hostile With**
 
 Eurasian Union
+
 Pan Islamic State
 
 **Neutral**
 
 African Union
+
 Chinese Federal Government
 
 
