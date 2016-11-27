@@ -1,0 +1,26 @@
+This USA is a vast technological wonderland, fueled by years of investing in new technology, AI, nanotechnology, robotics, 3d printing, space exploration and a dozen others sectors of the US are automated and a robot workforce maintains much of the population. The US again rises on the cheap labor of robots and ushers in a period in which most of the world suffers largely disease and the effects of climate change, as the food and resource wars engulf much of the world, the US remains stable and much of the population continues to migrate into cities. The US population continues to diverse, and elects both a woman and hispanic president, by the 2040s much of the US population lives to beyond 150 years. The appeal of the statehood in the union becomes attractive for nearly the entire hemisphere. The Canadians unable to military defend its arctic claims forms a security and en While the effects of climate change have but still suffers from a fractions political system, which is vast and  with a dark underbelly. The USA in 2050 remains a first tier superpower, is a supreme military power and economic and cultural power envy for its resources and technology.
+
+government of the USA in 2051, now composes 250 states stretching from the article circle to the antarctic circle and all of the western hemisphere, it's nearly 1.1 billion population is a nearly equal part white, hispanic, and black after nearly 20 years of open borders allowing Americans from all states to travel and live. Since the withdrawing from NATO, the departure the United States from the European security cooperation was re-written with the focused on the development of the Western hemisphere, much of the world security order in its wake. As the USA left Europe to fracture and the Middle East, and Africa to collapse from climate crisis, it even declined to compete directly with China and allowing it to dominant Asia after forming the grand East-West Trade Deal which settled trade and economic barriers between China and the USA.. Despite these barriers the United States of America reformed new trade agreements and created the North American and South American Trade Union, it was the binding economic agreement which lead to much of South America to be absorbed into the USA. The United States of America uses the Amero Dollar a unified currency.
+
+
+The USA provides 50 states.
+Brazil provides 26 states.
+Mexico provides 31 states.
+Columbia provides 33 states.
+Argentina provides 23 states.
+Canada provides 10 states.
+Peru provides 25 states.
+Venezuela provides 23 states.
+25 nations would each be included as independent states. Alphabetically and with populous nations (>10 million people) in bold, they are: Antigua and Barbuda, the Bahamas, Barbados, Belize, Bolivia, Chile, Costa Rica, Cuba, Dominica, the Dominican Republic, Ecuador, El Salvador, French Guiana, Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Nicaragua, Panama, Paraguay, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago, and Uruguay.
+If given a choice between being part of a Pan-Caribbean US state or a US state in their own right, I think Puerto Rico would opt to be a US state. I'm giving them that. (As things actually are now, they have a plurality in support of the status quo, and the rest are divided between statehood and independence.)
+All of the rest of the Caribbean territories would be included collectively as one Caribbean State of America that would include (in alphabetical order): Anguilla, Aruba, Bermuda, the Caribbean Netherlands, the Cayman Islands, Curaçao, the Falkland Islands, Guadeloupe, Martinique, Montserrat, Saint Barthélemy, Saint Kitts and Nevis, Saint Martin and Sint Maarten (same island, divided by language), the Turks and Caicos Islands, and the Virgin Islands (UK and US).  (It's a stretch to call Bermuda "Caribbean," but I'm including it anyway.)
+All of the North American territories, including the Canadian territories, the French possession of Saint Pierre and Miquelon, and Greenland would be included as one state as well.
+That creates 250 total states. You think it's hard to memorize all 50 states now? Just wait until there are 250 of them, most of them not named in English!
+
+That's 500 Senators. Today we have 435 Representatives and 100 Senators; keeping that same proportion, we'd have 2,175 Representatives in the new system. There'd be an average of one Representative for every 400,000 people (747,000 in Guyana, 71,000 in Dominica) and one Senator for ever 2.5 million people (9,000,000 in Chile, 35,500 in Dominica). We'd need an absolutely massive Capital building for these vastly more numerous Congressmen to meet in. There'd be 2,675 electoral votes up for grabs in the Presidential Election, with 1,338 required to win. The population of the new nation would be about a billion. More than 2/3rds of voters and roughly 3/4ths of Congressmen (from both houses) would be from outside of the existing borders of the United States of America. Surely, politics would be dramatically changed.
+
+Allies With	Hostile With	Neutral 
+        Commonwealth of Nations
+           European Union	Eurasian Union
+Pan Islamic State	African Union
+Chinese Federal Government
