@@ -16,3 +16,8 @@ Pan Islamic State
 
 African Union
 Chinese Federal Government
+
+
+The American Joint Force weapons background is all US based with some local units produced from Canada, Argentina, Brazil.
+
+The American Joint Force.
