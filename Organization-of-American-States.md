@@ -21,6 +21,8 @@ African Union
 Chinese Federal Government
 
 
-The American Joint Force weapons background is all US based with some local units produced from Canada, Argentina, Brazil.
+The OAS military is one of the best in the world. They have wide mix of very modern and dated but effective military hardware. You get quite a area of weapons immediately, and still some very high end equipment as your decks level up. 
 
-The American Joint Force.
+The OAS Army is called the "Fuerza Conjunta" and is primarily composed of weapon systems bulid in the US, some local units produced from Canada, Argentina, Brazil.
+
+The American Joint Force Air Force and Navy are also the most advanced in the game. They have a wide array of ships and aircraft to fill a mix of combat roles. 
