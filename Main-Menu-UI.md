@@ -5,7 +5,9 @@ Main Map UI
 World Game Clock - 
 Displays the world clock for the game, increments in roughly 1 second 1 hour in game.
 
-Final Draft-
+Final Draft- Pause Time, Speed up time, 
+
+
 
 Hover Over Country Info- 
 Selected Country - 
