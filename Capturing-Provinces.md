@@ -13,3 +13,11 @@ Covert Actions
 The game will allow you to take control of provinces through a series of diplomatic maneuvers.
 Exploiting heads of state or rigging elections can allow you to gain control of the province without having to fire a single shot. Using these methods will allow you to keep your military from being used up conquesting provinces. 
 
+The non-military ways:
+Rigging Elections, if you use the spy agency to rig the elections you will gain control of the province, you can then order the governor of the province to do a wide number of actions which will allow you to control the province without the country AI triggering the behavior of the overt military action. 
+
+Rigging elections takes a long time and requires a lot of money,  so it is much harder to do with large countries, a cheap way to deal with this instead is to target existing government officials and corporate heads, by blackmail and hacking. Using intelligence services to target these people they can be exploited for various means, depending on their vices and skills they can be used in the countries or provinces for various in game uses, they translate into actions which increase the favorability rating or other special abilities like gaining economic bonuses or control of the province. When you do deals with countries the targets are created and your intelligence services are able to target them, some can provide use, others can provide nothing, or could expose you to the host country which would damage relations trust index between them.
+
+
+Provinces can also be captured by taking advantage of the quality of life in the province so that they rebel against the government.
+If a province population is of a certain size and it services are not working for a certain time they will form rebels and attack the country, if you support these rebels you can gain control of the province.
